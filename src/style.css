@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  /* ต้องประกาศชื่อสีให้ตรงกับที่ใช้ใน Class */
+  --color-veryDarkViolet: #3b3054;
+  --color-darkViolet: #3b3054;
+  --color-veryDarkBlue: #232127;
+  --color-cyan-500: #2acfcf;
+  --color-grayishViolet: #9e9aa7;
+}
